@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "scraped_at": "2026-02-09T16:04:50.468434",
+    "department": "RADIOLOGY",
+    "url": "https://www.kghospital.com/radiology-imaging.html",
+    "total_doctors": 8,
+    "method": "traditional"
+  },
+  "department": {
+    "name": "RADIOLOGY",
+    "url": "https://www.kghospital.com/radiology-imaging.html",
+    "doctors": [
+      {
+        "name": "DR. SARAVANAN T R",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. RAJARAJAN",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. KARUNAKARAN M",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. REVATHY G",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. RAJKEERTHI N",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. POOJA KARPE",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. RAGUBHARATHI R",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      },
+      {
+        "name": "DR. FARHAT ABBAS KHAN M",
+        "credentials": "",
+        "specialization": "",
+        "department": "RADIOLOGY"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "cached_at": "2026-02-09T16:04:32.639884",
+  "total": 34,
+  "departments": [
+    {
+      "name": "Satellite Centre",
+      "url": "https://www.kghospital.com/satellite-centre.html"
+    },
+    {
+      "name": "DEPARTMENT",
+      "url": "https://www.kghospital.com/departments.html"
+    },
+    {
+      "name": "Inpatient Information",
+      "url": "https://www.kghospital.com/inpatient.html"
+    },
+    {
+      "name": "Outpatient information",
+      "url": "https://www.kghospital.com/outpatient.html"
+    },
+    {
+      "name": "Accommodation near KGH",
+      "url": "https://www.kghospital.com/accommodation-near.html"
+    },
+    {
+      "name": "Patient Profile Update Request",
+      "url": "https://www.kghospital.com/update_profile.php"
+    },
+    {
+      "name": "RESEARCH",
+      "url": "https://www.kghospital.com/research.html"
+    },
+    {
+      "name": "ANESTHESIOLOGY",
+      "url": "https://www.kghospital.com/anesthesiology.html"
+    },
+    {
+      "name": "BRAIN & SPINE",
+      "url": "https://www.kghospital.com/brain-spine-center.html"
+    },
+    {
+      "name": "CANCER CENTRE",
+      "url": "https://www.kghospital.com/cancer-centre.html"
+    },
+    {
+      "name": "CARDIOLOGY & CARDIOTHORACIC SURGERY",
+      "url": "https://www.kghospital.com/kg-heart-center.html"
+    },
+    {
+      "name": "DENTAL CARE",
+      "url": "https://www.kghospital.com/dental.html"
+    },
+    {
+      "name": "DERMATOLOGY",
+      "url": "https://www.kghospital.com/dermatology.html"
+    },
+    {
+      "name": "DIABETOLOGY",
+      "url": "https://www.kghospital.com/diabetes.html"
+    },
+    {
+      "name": "EAR NOSE AND THROAT",
+      "url": "https://www.kghospital.com/ear-nose-throat.html"
+    },
+    {
+      "name": "EYE",
+      "url": "https://www.kghospital.com/eye-hospital.html"
+    },
+    {
+      "name": "GENERAL AND FAMILY MEDICINE",
+      "url": "https://www.kghospital.com/family-medicine.html"
+    },
+    {
+      "name": "GASTROENTEROLOGY",
+      "url": "https://www.kghospital.com/gastroenterology.html"
+    },
+    {
+      "name": "GENERAL SURGERY",
+      "url": "https://www.kghospital.com/general-surgery.html"
+    },
+    {
+      "name": "INTERVENTIONAL RADIOLOGY",
+      "url": "https://www.kghospital.com/interventional-radiology.html"
+    },
+    {
+      "name": "KIDNEY CENTER",
+      "url": "https://www.kghospital.com/nephrology.html"
+    },
+    {
+      "name": "ORTHOPEDIC",
+      "url": "https://www.kghospital.com/orthopaedics.html"
+    },
+    {
+      "name": "PLASTIC SURGERY",
+      "url": "https://www.kghospital.com/plastic-surgery.html"
+    },
+    {
+      "name": "PEDIATRICS",
+      "url": "https://www.kghospital.com/pediatric.html"
+    },
+    {
+      "name": "PULMONOLOGY",
+      "url": "https://www.kghospital.com/pulmonology.html"
+    },
+    {
+      "name": "PSYCHIATRY",
+      "url": "https://www.kghospital.com/psychology.html"
+    },
+    {
+      "name": "RADIOLOGY",
+      "url": "https://www.kghospital.com/radiology-imaging.html"
+    },
+    {
+      "name": "ROBOTIC SURGERY",
+      "url": "https://www.kghospital.com/robotic-surgery.html"
+    },
+    {
+      "name": "UROLOGY",
+      "url": "https://www.kghospital.com/urology.html"
+    },
+    {
+      "name": "VASCULAR SURGERY",
+      "url": "https://www.kghospital.com/vascular-surgery.html"
+    },
+    {
+      "name": "WOMENS CENTER",
+      "url": "https://www.kghospital.com/gynecology.html"
+    },
+    {
+      "name": "WEIGHT LOSS (WOW) CLINIC",
+      "url": "https://www.kghospital.com/weight-optimisation-and-wellness-clinic.html"
+    },
+    {
+      "name": "KG Hospital Ganapathy",
+      "url": "https://www.kghospital.com/kg-speciality-centre.html"
+    },
+    {
+      "name": "NEUROLOGY",
+      "url": "https://www.kghospital.com/neurology.html"
+    }
+  ]
+}
